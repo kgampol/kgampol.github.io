@@ -3,11 +3,11 @@
 
 export const profile = {
   name: "Kenneth Gampol",
-  role: "AI/ML Software Engineer",
+  role: "AI & Autonomy Software Engineer",
   org: "The Boeing Company",
   location: "St. Louis, MO",
   summary:
-    "AI/ML software engineer at Boeing in St. Louis, working on agentic AI, flight software, and autonomy. M.S. in Computer & Information Technology from UPenn, B.S. in Mechanical Engineering from UC Merced.",
+    "AI & autonomy software engineer at Boeing in St. Louis, working on agentic AI, flight software, and autonomy. M.S. in Computer & Information Technology from UPenn, B.S. in Mechanical Engineering from UC Merced.",
   badges: ["US Citizen", "Active Secret Clearance", "Willing to Relocate"],
   email: "kgampol@alumni.upenn.edu",
   links: {
@@ -96,7 +96,7 @@ export type Role = {
 
 export const experience: Role[] = [
   {
-    title: "AI/ML Software Engineer",
+    title: "AI & Autonomy Software Engineer",
     org: "The Boeing Company",
     logo: "/img/boeing.png",
     place: "St. Louis, MO",
@@ -117,7 +117,7 @@ export const experience: Role[] = [
     dates: "May 2024 — May 2025",
   },
   {
-    title: "Automation & Systems Engineer",
+    title: "Project Lead, Automation & Computer Vision",
     org: "Sun-Maid Growers of California",
     logo: "/img/sunmaid.png",
     place: "Kingsburg, CA",
