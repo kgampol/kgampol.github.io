@@ -56,7 +56,7 @@ export const projects: Project[] = [
     context: "Wharton AI Hackathon · Top 10 Finalist",
     dates: "Mar 2025",
     summary:
-      "A study assistant that turns lecture PDFs, videos, and notes into summaries and adaptive quizzes, built by a team I led in 24 hours.",
+      "A study assistant that turns lecture PDFs, videos, and notes into summaries and adaptive quizzes. I led a team of Penn MS CS students and Wharton MBAs that built it in 24 hours.",
     points: [
       "Retrieval-augmented generation with embedding-based similarity search, so answers stay grounded in the course material.",
       "An adaptive quiz engine that classifies concepts and targets the ones you're weakest on.",
