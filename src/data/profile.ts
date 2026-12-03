@@ -153,10 +153,12 @@ export const education = [
 ];
 
 export const skills: { group: string; items: string[] }[] = [
-  { group: "Languages", items: ["Python", "C++ 14/17/20", "C#", "Rust", "TypeScript", "Java", "SQL", "Bash"] },
-  { group: "AI / ML", items: ["PyTorch", "TensorFlow", "HuggingFace", "LLM Inference", "RAG", "Agentic AI", "BERT"] },
-  { group: "Infrastructure", items: ["CUDA", "ROS 2", "TCP/UDP", "Docker", "Kubernetes", "VectorDBs", "Observability"] },
-  { group: "Frameworks & Cloud", items: ["AWS", "React", "FastAPI", "Flask", "Node.js", "PySpark", "CI/CD"] },
+  { group: "Languages", items: ["Python", "C++ 14/17/20", "C", "Rust", "C#", "MATLAB/Simulink", "TypeScript", "Java", "SQL", "Bash"] },
+  { group: "Autonomy & Simulation", items: ["6-DOF Flight Simulation", "Monte Carlo", "SIL/HIL", "ROS 2", "Reachability Analysis", "SLAM"] },
+  { group: "Systems & Networking", items: ["Linux (RHEL)", "TCP/IP", "UDP Multicast", "Shared Memory", "Protocol Buffers", "DIS", "MIL-STD-1553"] },
+  { group: "AI & Vision", items: ["PyTorch", "TensorFlow", "CUDA", "OpenCV", "Hugging Face", "LLMs", "LLM Inference", "RAG", "Agentic AI", "BERT"] },
+  { group: "Infrastructure", items: ["Docker", "Kubernetes", "CI/CD", "Git", "CMake", "VectorDBs", "Observability"] },
+  { group: "Frameworks & Cloud", items: ["AWS", "React", "FastAPI", "Flask", "Node.js", "PySpark"] },
 ];
 
 export const leadership = [
